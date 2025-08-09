@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo Class dan Dark Mode</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+  </head>
+  <body class="bg-white dark:bg-slate-700">
+    <button id="dark-mode" class="my-5 bg-slate-500 px-5 py-2 rounded-lg cursor-pointer text-white font-semibold block mx-auto hover:bg-slate-600 active:bg-slate-700 shadow-lg dark:bg-sky-400 dark:hover:bg-sky-500 dark:active:bg-sky-600">Dark Mode</button>
+
+    <div class="w-1/2 p-10 m-auto mb-5 font-serif border border-gray-200 shadow-lg rounded-2xl dark:bg-blue-200 group dark:text-slate-900 bg-sky-600 text-slate-100 dark:selection:bg-lime-50 dark:selection:text-black spacing border-none">
+      <h2 class="mb-3 text-3xl font-semibold">Card</h2>
+      <p class="first-letter:text-5xl first-letter:float-left first-letter:mr-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, officiis sapiente atque dolorem reiciendis amet non eos necessitatibus minima pariatur iste id totam illum inventore tempore nulla nostrum ad suscipit.</p>
+    </div>
+
+    <div class="w-1/2 px-5 py-10 mx-auto mb-20 border-2 rounded-md shadow-lg bg-slate-300 dark:bg-slate-100">
+      <form action="">
+        <label for="email">
+          <span class="block mb-3  text-slate-600 after:content-['*'] after:text-red-500 after:text-lg after:ml-1 dark:text-slate-900">Email</span>
+        </label>
+        <input type="email" class="w-full px-3 py-2 rounded-md shadow-md border-1 border-slate-100 focus:outline-none focus:ring-1 focus:ring-slate-500 peer invalid:focus:ring-red-600 invalid:focus:text-red-600" placeholder="Masukkan Email" />
+        <p class="invisible m-1  texl-xl peer-invalid:visible text-red-500">Email invalid</p>
+      </form>
+    </div>
+
+    <script>
+      const html = document.documentElement;
+      const darkMode = document.getElementById("dark-mode");
+
+      darkMode.addEventListener("click", () => {
+        html.classList.toggle("dark");
+
+        if(html.classList.contains("dark")) {
+          darkMode.textContent = "Light Mode";
+        } else {
+          darkMode.textContent = "Dark Mode";
+        }
+      })
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layouting</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <h1 class="text-2xl font-semibold my-5 text-center lg:text-4xl text-slate-900">Latihan Flexbox</h1>
+
+  <div class="container px-10 my-5 max-w-[550px] mx-auto shadow-lg py-5 rounded-xl sm:max-w-[650px] lg:max-w-5xl lg:flex xl:max-w-[95%] gap-5 border border-slate-300 lg:items-center lg:py-10">
+    <div class="lg:w-1/2">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl mb-4 lg:mb-6 font-bold text-slate-800">Rudz Code</h1>
+      <img src="/img/ryzen.jpg" alt="Keyboard" class="sm:h-[350px] sm:w-full sm:object-cover lg:hidden rounded-xl shadow-xl">
+      <h2 class="mt-6 text-2xl sm:text-3xl lg:text-4xl mb-2 lg:mb-4 font-semibold text-slate-800">Belajar coding itu seru!</h2>
+      <p class="text-slate-600 sm:text-xl lg:text-2xl">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero suscipit ea dolorem error ipsa laboriosam deserunt impedit perspiciatis iure accusamus dolor eos veniam possimus numquam soluta, alias quis quas assumenda!</p>
+    </div>
+    <div class="lg:w-1/2 flex justify-end">
+      <img src="/img/ryzen.jpg" alt="Keyboard" class="w-full xl:w-10/12 sm:object-cover hidden lg:inline-block rounded-xl shadow-xl">
+    </div>
+  </div>
+
+</body>
+</html>
